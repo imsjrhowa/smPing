@@ -1,0 +1,1 @@
+python -m PyInstaller --onefile --noconsole --icon=ping_app_icon.ico --add-data "ping_app_icon.ico;." ping.pyw
